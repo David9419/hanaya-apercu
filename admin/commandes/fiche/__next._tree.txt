@@ -1,7 +1,7 @@
-:HL["/hanaya-apercu/_next/static/chunks/1ptrcpk3r_j-j.css","style"]
+:HL["/hanaya-apercu/_next/static/chunks/0tn197korhjja.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"fiche","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"commandes","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
-0:{"b":"dIvgU8dIYiTD0sHKXnyh6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DMiaFcpLJQ5DQMHJ0ud6M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
