@@ -1,7 +1,7 @@
-:HL["/hanaya-apercu/_next/static/chunks/0tn197korhjja.css","style"]
+:HL["/hanaya-apercu/_next/static/chunks/2n_l8ujbnc5t3.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"petit-dejeuner","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"rayons","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(espace)","h":96,"c":"$Q2"}]]
-0:{"b":"DMiaFcpLJQ5DQMHJ0ud6M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"YSw65vorxO-P57GiUBLXX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
